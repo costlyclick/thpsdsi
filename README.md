@@ -8,7 +8,7 @@ You can also add the original game soundtrack. Transfer these 15 files to the /t
 
 THPS2/Music/ltix16.dat - ltix30.dat
 
-All levels, skaters, and costumes are unlocked from the start. Press up and down to toggle costumes.
+All levels, skaters, and outfits are unlocked from the start. Press up and down to toggle outfits.
 
 Reverts, spine transfer, and level outs are added from later games in the series.
 

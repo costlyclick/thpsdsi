@@ -10,7 +10,7 @@ THPS2/Music/ltix16.dat - ltix30.dat
 
 All levels, skaters, and outfits are unlocked from the start. Press up and down to toggle outfits.
 
-Reverts, spine transfer, and level outs are added from later games in the series.
+Reverts, spine transfers, and level outs are added from later games in the series.
 
 Press the Select button to toggle between the game and music browser.
 

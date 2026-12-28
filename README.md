@@ -15,8 +15,11 @@ Reverts, spine transfer, and level outs are added from later games in the series
 Music controls:
 
 Select+Left: Next track
+
 Select+Right: Next track
+
 Select+Down: Pause
+
 Select+Up: Shuffle
 
 My apologies in advance for not targeting the OG DS. I normally take pride in doing so. The DSi barely pulls this all off after several rounds of optimization.

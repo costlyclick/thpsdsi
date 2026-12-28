@@ -4,7 +4,7 @@ Free skate all of THPS 1 and 2 at 30 FPS on the DSi using your own music on your
 
 You will need two files from the PC release - THawk2.exe and ALL.PKR added to /thpsdsi. These can be extracted from the ISO. Use the included thpsdsi.html to confirm your files are valid.
 
-You can also add the original game soundtrack. Transfer these 15 files to the /thpsdsi folder
+You can also add the original game soundtrack. Transfer these 15 files to the /thpsdsi folder:
 
 THPS2/Music/ltix16.dat - ltix30.dat
 

@@ -16,7 +16,7 @@ Press the Select button to toggle between the game and music browser.
 
 Music controls:
 
-Select+Left: Next track
+Select+Left: Previous track
 
 Select+Right: Next track
 

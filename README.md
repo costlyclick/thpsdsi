@@ -1,6 +1,6 @@
 Let's crank the fever dream meter to maximum! This is a recompilation of Tony Hawk's Pro Skater 2 for the DSi.
 
-Free skate all of THPS 1 and 2 at 30 FPS on the DSi using your own music on your SD card. MP3, FLAC, and various game music formats are supported. Press the Select button to toggle between the game and music browser.
+Free skate all of THPS 1 and 2 at 30 FPS on the DSi using your own music on your SD card. MP3, FLAC, and various game music formats are supported. Music is read from /music on the root of the card.
 
 You will need two files from the PC release - THawk2.exe and ALL.PKR added to /thpsdsi. These can be extracted from the ISO. Use the included thpsdsi.html to confirm your files are valid.
 
@@ -11,6 +11,8 @@ THPS2/Music/ltix16.dat - ltix30.dat
 All levels, skaters, and outfits are unlocked from the start. Press up and down to toggle outfits.
 
 Reverts, spine transfer, and level outs are added from later games in the series.
+
+Press the Select button to toggle between the game and music browser.
 
 Music controls:
 

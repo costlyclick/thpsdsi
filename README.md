@@ -29,3 +29,6 @@ My apologies in advance for not targeting the OG DS. I normally take pride in do
 This is built from the THPSource2 project using Claude. No game data is included and no infringement is intended.
 
 Career mode is not yet active. This may be added in the future depending on feedback.
+
+<img width="647" height="658" alt="image" src="https://github.com/user-attachments/assets/33c76c1a-0c53-41c4-aa31-4614f3b30a79" />
+

@@ -12,6 +12,13 @@ All levels, skaters, and costumes are unlocked from the start. Press up and down
 
 Reverts, spine transfer, and level outs are added from later games in the series.
 
+Music controls:
+
+Select+Left: Next track
+Select+Right: Next track
+Select+Down: Pause
+Select+Up: Shuffle
+
 My apologies in advance for not targeting the OG DS. I normally take pride in doing so. The DSi barely pulls this all off after several rounds of optimization.
 
 This is built from the THPSource2 project using Claude. No game data is included and no infringement is intended.
